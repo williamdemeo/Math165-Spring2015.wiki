@@ -1,0 +1,3 @@
+If you have general questions about the course, or its content, please edit this page using the Edit button above, and type your question in the box that appears. Your professor will be notified immediately that you have edited this page, and should post an answer within 24 hours.
+
+(If you don't see an Edit button, it means you have not yet logged into your GitHub account. If you don't have a GitHub account, consider creating one---it's free!)
