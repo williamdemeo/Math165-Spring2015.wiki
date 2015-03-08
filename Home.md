@@ -12,8 +12,3 @@ Signing up for a GitHub account is free, and the site is incredibly useful, main
 
 To use this wiki to ask a general question about the course, click the "General Questions" link on the right and then select "Edit."
 
-To receive notifications of all changes to these Wiki pages, give the following url to your RSS reader:
-
-https://github.com/williamdemeo/Math301-Fall2014/wiki.atom
-
-(If you don't know what RSS is, see https://en.wikipedia.org/wiki/RSS)
